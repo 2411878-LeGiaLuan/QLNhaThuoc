@@ -1,0 +1,14 @@
+D:\PharmaDeskApp\PharmaDesk\bin\Debug\net8.0-windows\PharmaDesk.exe
+D:\PharmaDeskApp\PharmaDesk\bin\Debug\net8.0-windows\PharmaDesk.deps.json
+D:\PharmaDeskApp\PharmaDesk\bin\Debug\net8.0-windows\PharmaDesk.runtimeconfig.json
+D:\PharmaDeskApp\PharmaDesk\bin\Debug\net8.0-windows\PharmaDesk.dll
+D:\PharmaDeskApp\PharmaDesk\bin\Debug\net8.0-windows\PharmaDesk.pdb
+D:\PharmaDeskApp\PharmaDesk\obj\Debug\net8.0-windows\PharmaDesk.GeneratedMSBuildEditorConfig.editorconfig
+D:\PharmaDeskApp\PharmaDesk\obj\Debug\net8.0-windows\PharmaDesk.AssemblyInfoInputs.cache
+D:\PharmaDeskApp\PharmaDesk\obj\Debug\net8.0-windows\PharmaDesk.AssemblyInfo.cs
+D:\PharmaDeskApp\PharmaDesk\obj\Debug\net8.0-windows\PharmaDesk.csproj.CoreCompileInputs.cache
+D:\PharmaDeskApp\PharmaDesk\obj\Debug\net8.0-windows\PharmaDesk.dll
+D:\PharmaDeskApp\PharmaDesk\obj\Debug\net8.0-windows\refint\PharmaDesk.dll
+D:\PharmaDeskApp\PharmaDesk\obj\Debug\net8.0-windows\PharmaDesk.pdb
+D:\PharmaDeskApp\PharmaDesk\obj\Debug\net8.0-windows\PharmaDesk.genruntimeconfig.cache
+D:\PharmaDeskApp\PharmaDesk\obj\Debug\net8.0-windows\ref\PharmaDesk.dll
