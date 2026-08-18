@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PharmaDesk")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+48523b47b816b7ab9c67fab38833bbbbcc7ece82")]
 [assembly: System.Reflection.AssemblyProductAttribute("PharmaDesk")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PharmaDesk")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

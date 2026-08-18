@@ -12,3 +12,4 @@ D:\PharmaDeskApp\PharmaDesk\obj\Debug\net8.0-windows\refint\PharmaDesk.dll
 D:\PharmaDeskApp\PharmaDesk\obj\Debug\net8.0-windows\PharmaDesk.pdb
 D:\PharmaDeskApp\PharmaDesk\obj\Debug\net8.0-windows\PharmaDesk.genruntimeconfig.cache
 D:\PharmaDeskApp\PharmaDesk\obj\Debug\net8.0-windows\ref\PharmaDesk.dll
+D:\PharmaDeskApp\PharmaDesk\obj\Debug\net8.0-windows\PharmaDesk.sourcelink.json
